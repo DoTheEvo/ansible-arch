@@ -157,8 +157,8 @@ alias duf='duf --hide special'
 # ----------------------------------------------------------------------------
 # YT-DLP ---------------------------------------------------------------------
 
-alias you='yt-dlp --embed-chapters --embed-subs --sub-lang en --write-subs --write-auto-subs --compat-options no-keep-subs --sub-format srt --merge-output-format mkv --sleep-subtitles 60 -f "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best"'
-alias you2='yt-dlp --embed-chapters --embed-subs --sub-lang en --write-subs --write-auto-subs --compat-options no-keep-subs --sub-format srt --merge-output-format mkv --sleep-subtitles 60 -f "bestvideo[height=1440]+bestaudio/bestvideo[height<=1080]+bestaudio/best"'
-alias youp='yt-dlp --embed-chapters --embed-subs --sub-lang en --write-subs --write-auto-subs --compat-options no-keep-subs --sub-format srt --merge-output-format mkv --sleep-subtitles 60 -f "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best" -o "%(playlist_index)02d_ %(title)s.%(ext)s"'
+alias you='yt-dlp --embed-chapters --embed-subs --sub-lang en --write-subs --write-auto-subs --compat-options no-keep-subs --sub-format srt --merge-output-format mkv --sleep-subtitles 70 -f "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best"'
+alias you2='yt-dlp --embed-chapters --embed-subs --sub-lang en --write-subs --write-auto-subs --compat-options no-keep-subs --sub-format srt --merge-output-format mkv --sleep-subtitles 70 -f "bestvideo[height=1440]+bestaudio/bestvideo[height<=1080]+bestaudio/best"'
+alias youp='yt-dlp --embed-chapters --embed-subs --sub-lang en --write-subs --write-auto-subs --compat-options no-keep-subs --sub-format srt --merge-output-format mkv --sleep-subtitles 70 -f "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best" -o "%(playlist_index)02d_ %(title)s.%(ext)s"'
 # ----------------------------------------------------------------------------
 # ----------------------------------------------------------------------------

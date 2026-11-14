@@ -17,6 +17,17 @@ prepend_keymap = [
   { on = [ "<Home>" ], run = "arrow -99999999", desc = "Jump to first item" },
   { on = [ "<End>" ], run = "arrow 99999999", desc = "Jump to last item" },
   { on = [ "<Delete>" ], run = "remove", desc = "Delete selected files" },
+  # WINDOWS STYLE STUFF
+  { on = [ "<C-c>" ], run = "yank", desc = "Copy selected files" },
+  { on = [ "<C-x>" ], run = "yank --cut", desc = "Cut selected files" },
+  { on = [ "<C-v>" ], run = [ "paste", "unyank" ], desc = "Paste and clear yank register" },
+  { on = [ "<F2>" ], run = "rename --cursor=before_ext", desc = "Rename file" },
   # PLUGINS USED
   { on = [ "<Enter>" ], run = "plugin smart-enter", desc = "Enter the child directory, or open the file" },
+]
+
+[input]
+prepend_keymap = [
+  # FIX VIM MODE IN INPUTS
+  { on = "<Esc>", run = "close", desc = "Cancel input" },
 ]
