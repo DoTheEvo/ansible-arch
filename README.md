@@ -140,7 +140,7 @@ with IPs of machines you want to *change*.
 
 https://github.com/user-attachments/assets/aea0665a-4276-491c-89d3-9cbdf578576e
 
-The core application is yazi file manager.<br>
+The core application is **yazi** file manager.<br>
 
 * run with `zz` or `yy`, I picked z cuz its more reachable, plus the Z sound in yazi<br>
   run with `zzz` or `yyy` to run as root with current user variables<br>
@@ -159,12 +159,13 @@ The core application is yazi file manager.<br>
   * `s` - search using fd
 * press `g` - go-to dialogue to see bookmarked places, they are defined in yazi `keymap.toml` 
 * `a` - creates a file, if the name ends with `/` it creates a directory
-* `y` - copy selected file, `p` - paste that file<br>
+* `ctrl+c / ctrl+x` - copy / cut selected file, `ctrl+v` - paste that file<br>
   whats nice is that if a file with the name exist, it ads `_1` to the new copy,
-  which makes for quick and easy creation of a backup of a file before editing it<br>
-  `x` moves the file
+  which makes for quick and easy creation of a backup of a file before editing it
 * `t` - a new tab
 * `,` and then `S` - sorts by size which shows directories size
+* `cf` - kopies filename, or `cc` copies entire path, `cd` copies dir path<br>
+  just know `c` is useful and it shows what to press to copy what..
 
 In the shell one can also use locate to search for something - `locate caddyfile`<br>
 alias is sets so that locate is not case sensitive<br>
