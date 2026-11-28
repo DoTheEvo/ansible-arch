@@ -251,7 +251,7 @@
 
           [Service]
           Type=oneshot
-          ExecStart=/bin/bash -c 'for home in /root /home/*; do user=$(basename "$home"); [ "$home" = "/root" ] && user=root; trash_dir="$home/.local/share/Trash"; if [ -d "$trash_dir" ]; then chown -R "$user":"$user" "$trash_dir"; sudo -u "$user" trash-empty 30 2>>/var/log/trash-empty-errors.log; fi; done; exit 0'
+          ExecStart=/bin/bash -c 'for home in /root /home/*; do user=$(basename "$home"); [ "$home" = "/root" ] && user=root; trash="$home/.local/share/Trash"; [ -d "$trash" ] || continue; chown -R "$user": "$trash"; runuser -u "$user" -- trash-empty 30 2>>/var/log/trash-empty-errors.log; done; exit 0'
 
     - name: create trash-empty.timer file
       copy:
