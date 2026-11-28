@@ -504,7 +504,7 @@
         name:
           - micro
 
-    - name: copy config directory with prefernces, hotkeys, syntax highlight
+    - name: copy config directory with preferences, hotkeys, syntax highlight
       become: no
       copy:
         src: .config/micro
@@ -523,19 +523,19 @@
         follow: no
       register: root_micro_config
 
-    - name: remove root micro config if it's a real directory, not a symlink
+    - name: previous versions used symlink for root, here it is removed
       file:
         path: /root/.config/micro
         state: absent
-      when: root_micro_config.stat.exists and not root_micro_config.stat.islnk
+      when: root_micro_config.stat.islnk | default(false)
 
-    - name: symlink users micro config for the root, so that it works in sudo
-      file:
-        src: "/home/{{ ansible_user }}/.config/micro"
-        dest: /root/.config/micro
-        state: link
-        force: yes
-        follow: false
+    - name: copy micro config to root
+      copy:
+        src: .config/micro
+        dest: /root/.config
+        owner: root
+        group: root
+        mode: preserve
 
     - name: set default editor system-wide
       copy:
